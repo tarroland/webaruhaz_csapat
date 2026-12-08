@@ -18,26 +18,26 @@
 
 Csinálja: Vanda
 
-![kezdolap](/webaruhazkepek/kezdolap.drawio.png)
+![kezdolap](/drotvaz/kezdolap.drawio.png)
 
 ### Kosár
 
 Csinálja: Vanda
 
-![kosar](/webaruhazkepek/kosar.drawio.png)
+![kosar](/drotvaz/kosar.drawio.png)
 
 
 ### Termékek
 
 Csinálja: Roli
 
-![kosar](/webaruhazkepek/publictermek.png)
+![kosar](/drotvaz/publictermek.png)
 
 ### 1 Termék megjelenítés
 
 Csinálja: Roli
 
-![1termek](/webaruhazkepek/1termek.drawio.png)
+![1termek](/drotvaz/1termek.drawio.png)
 
 ## Admin
 
@@ -45,11 +45,11 @@ Csinálja: Roli
 
 Csinálja: Roli
 
-![termekek](/webaruhazkepek/termekek.drawio.png)
+![termekek](/drotvaz/termekek.drawio.png)
 
 ### Rendelések
 
 Csinálja: Vanda
 
-![rendelesek](/webaruhazkepek/rendelesek.drawio.png)
+![rendelesek](/drotvaz/rendelesek.drawio.png)
 
