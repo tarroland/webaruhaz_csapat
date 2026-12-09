@@ -116,3 +116,69 @@ aside{
 footer{
     grid-area: f;
 }
+
+@media (max-width:400px) {
+    
+    main{
+        display: grid;
+        width: 100%;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "h"
+        "n"
+        "as"
+        "ar"
+        "f";
+    }
+
+    aside{
+        justify-content: center;    
+    }
+
+    .kezdolap_kartyak{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .kezdolap_kartya{
+        object-fit: cover;
+    }
+
+    .kezdolap_kartya img{
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+@media (max-width:700px) {
+    
+    main{
+        display: grid;
+        width: 100%;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+        "h"
+        "n"
+        "as"
+        "ar"
+        "f";
+    }
+
+    aside{
+        justify-content: center;    
+    }
+
+    .kezdolap_kartyak{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .kezdolap_kartya{
+        object-fit: cover;
+    }
+
+    .kezdolap_kartya img{
+        width: 100%;
+        object-fit: cover;
+    }
+}
